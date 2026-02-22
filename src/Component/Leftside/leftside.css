@@ -1,0 +1,35 @@
+.top{
+    padding: 10px;
+}
+.search{
+    margin-top: 10px;
+    padding: 5px 10px;
+}
+.list{
+    padding: 5px 10px;
+
+}
+.friend:hover span{
+    color:white !important
+}
+::-webkit-scrollbar{
+    display: none;
+}
+.friend{
+    margin-top: 5px;
+}
+.dropdown{
+    padding: 10px;
+    margin-top: 5px;
+    
+
+}
+.dot .dropdown{
+    display: none;
+}
+.dot:hover .dropdown {
+    display: block;
+}
+.hr{
+    margin: 5px 0px;
+}

@@ -1,0 +1,23 @@
+.chat-top{
+    padding: 5px 0px;
+}
+.chat-bottom{
+    padding: 10px 15px;
+}
+.main{
+    padding: 0px 16px;
+}
+.text-s{
+    border-radius: 8px 8px 0px 8px;
+    padding: 5px 10px;
+}
+.text-r{
+    border-radius: 8px 8px 8px 0px;
+    padding: 5px 10px;
+}
+.sender{
+    padding-right: 10px;
+}
+.resever{
+    padding-left: 10px;
+}
